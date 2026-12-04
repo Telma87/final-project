@@ -41,11 +41,36 @@ animated feature film.
 
 ## Main Business Question
 
-Considering the evolution of the animation industry over
-the past 25 years, what investment and production strategies
-offer a film production company the strongest prospects
-for both commercial success and artistic recognition
-over the next five years?
+Considering the evolution of the animation industry between
+2001 and 2025, what investment and production strategies
+could offer a film production company the strongest prospects
+for both commercial success and artistic recognition for
+an animated feature film scheduled for release in 2030–2031?
+
+## Definition of Success
+
+The project considers two complementary dimensions of success:
+
+### Commercial Success
+
+- Worldwide box office revenue.
+- Revenue relative to production budget.
+- Commercial performance compared with similar productions.
+
+### Artistic Recognition
+
+- Academy Award nominations.
+- Academy Award wins.
+- Recognition across different award categories.
+
+An award nomination is considered a form of artistic
+recognition, regardless of whether it results in a win.
+
+Commercial performance and artistic recognition will be
+analysed both independently and in relation to each other.
+
+Specific performance indicators and success thresholds
+will be defined following the exploratory data analysis.
 
 ## Analytical Objectives
 
@@ -106,10 +131,6 @@ predict future movie performance.
 The final analytical scope will be refined following
 the initial data quality assessment.
 
-
-## Project Track
-
-Track B - Business Analytics
 
 ## Technologies
 
