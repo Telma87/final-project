@@ -1,0 +1,22 @@
+
+# Python environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+
+# Original datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
