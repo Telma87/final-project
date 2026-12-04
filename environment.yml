@@ -5,4 +5,7 @@ dependencies:
   - python=3.12
   - jupyter
   - ipykernel
-prefix: C:\Users\telma\anaconda3\envs\final-project
+  - seaborn
+  - pandas
+  - matplotlib
+  - numpy

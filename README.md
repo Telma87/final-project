@@ -1,37 +1,111 @@
 
 # Beyond Disney: 25 Years of Animated Cinema
 
-## Project Overview
+*Using historical industry trends to inform the future of animated film production.*
 
-Data Analytics Capstone Project developed as part of the
-Ironhack Data Analytics Bootcamp.
+## Business Context
 
-This project explores the evolution of the animation industry
-between 2001 and 2025, focusing on studio competition,
-commercial performance, audience reception and artistic
-recognition.
+The animation industry has undergone significant technological,
+artistic and commercial changes over the past 25 years.
+
+Historically dominated by a small number of major studios,
+the industry has evolved into a more diverse competitive
+landscape, with different production approaches, animation
+techniques and artistic styles.
+
+Commercial success and artistic recognition represent two
+important but potentially different dimensions of success
+within the animation industry.
 
 ## Business Problem
 
-The animation industry has experienced significant changes
-in technology, artistic styles and competition over the
-past 25 years.
+A film production company is considering investing in the
+development of a new animated feature film, with an estimated
+production timeline of four to five years and an expected
+release in 2030–2031.
 
-Understanding the relationship between commercial success
-and artistic recognition can help animation studios and
-film distributors make more informed strategic decisions
-regarding future productions.
+Given the long development cycle and financial commitment
+associated with animated feature films, the company needs
+to make informed investment and creative decisions that
+consider not only current market performance but also the
+historical evolution of the animation industry.
 
-## Preliminary Objectives
+The company aims to identify production strategies that
+offer promising prospects for both commercial success
+and artistic recognition.
 
-- Analyse the evolution of the animation industry.
-- Investigate changes in studio dominance and competition.
-- Compare production budgets and box office performance.
-- Analyse Oscar nominations and wins across animation studios.
-- Explore the relationship between commercial success
-  and artistic recognition.
-- Investigate audience reception and animation techniques,
-  subject to data availability.
+## Target Stakeholder
+
+A film production company planning to invest in a new
+animated feature film.
+
+## Main Business Question
+
+Considering the evolution of the animation industry over
+the past 25 years, what investment and production strategies
+offer a film production company the strongest prospects
+for both commercial success and artistic recognition
+over the next five years?
+
+## Analytical Objectives
+
+### Market and Competitive Evolution
+
+- Analyse the evolution of the animation industry between
+  2001 and 2025.
+- Investigate changes in studio competition, production
+  volume and box office share.
+- Identify established, emerging and declining trends.
+
+### Commercial Performance
+
+- Analyse the relationship between production budgets
+  and worldwide box office revenue.
+- Compare commercial performance across studios, genres
+  and production characteristics.
+- Evaluate historical revenue-to-budget ratios.
+
+### Artistic Recognition
+
+- Analyse Academy Award nominations and wins.
+- Compare artistic recognition rates across studios.
+- Investigate the relationship between commercial
+  performance and artistic recognition.
+- Identify characteristics associated with award recognition.
+
+### Creative and Artistic Evolution
+
+Subject to data availability:
+
+- Investigate the evolution of animation techniques
+  and visual styles.
+- Compare commercial and artistic performance across
+  different animation approaches.
+- Explore audience reception, genres and source material.
+
+## Expected Business Value
+
+The project aims to provide evidence-based recommendations
+to support long-term investment decisions, budget allocation,
+creative direction and competitive positioning for the
+development of a new animated feature film.
+
+The analysis will identify historical patterns and strategic
+opportunities rather than attempt to guarantee or precisely
+predict future movie performance.
+
+## Project Scope
+
+- Industry: Film and Entertainment
+- Focus: Animated feature films
+- Historical analysis period: 2001–2025
+- Investment decision year: 2026
+- Expected film release: 2030–2031
+- Project track: Track B - Business Analytics
+
+The final analytical scope will be refined following
+the initial data quality assessment.
+
 
 ## Project Track
 
