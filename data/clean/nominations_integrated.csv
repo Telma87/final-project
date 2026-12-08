@@ -1,0 +1,429 @@
+film_id,category,award_year,winner,award_organisation,nomination_id
+313,Animated Feature Film,2001,False,Academy Awards,1
+6,Animated Feature Film,2001,False,Academy Awards,2
+8,Animated Feature Film,2001,True,Academy Awards,3
+6,Music (Original Score),2001,False,Academy Awards,4
+6,Music (Original Song),2001,True,Academy Awards,5
+6,Sound Editing,2001,False,Academy Awards,6
+8,Writing (Screenplay Based On Material Previously Produced Or Published),2001,False,Academy Awards,7
+19,Animated Feature Film,2002,False,Academy Awards,8
+71,Animated Feature Film,2002,False,Academy Awards,9
+91,Animated Feature Film,2002,False,Academy Awards,10
+12,Animated Feature Film,2002,True,Academy Awards,11
+100,Animated Feature Film,2002,False,Academy Awards,12
+662,Music (Original Song),2002,False,Academy Awards,13
+81,Animated Feature Film,2003,False,Academy Awards,14
+3,Animated Feature Film,2003,True,Academy Awards,15
+304,Animated Feature Film,2003,False,Academy Awards,16
+3,Music (Original Score),2003,False,Academy Awards,17
+304,Music (Original Song),2003,False,Academy Awards,18
+3,Sound Editing,2003,False,Academy Awards,19
+3,Writing (Original Screenplay),2003,False,Academy Awards,20
+7,Animated Feature Film,2004,True,Academy Awards,21
+67,Animated Feature Film,2004,False,Academy Awards,22
+25,Animated Feature Film,2004,False,Academy Awards,23
+25,Music (Original Song),2004,False,Academy Awards,24
+70,Music (Original Song),2004,False,Academy Awards,25
+7,Sound Editing,2004,True,Academy Awards,26
+70,Sound Editing,2004,False,Academy Awards,27
+7,Sound Mixing,2004,False,Academy Awards,28
+70,Sound Mixing,2004,False,Academy Awards,29
+7,Writing (Original Screenplay),2004,False,Academy Awards,30
+38,Animated Feature Film,2005,False,Academy Awards,31
+41,Animated Feature Film,2005,False,Academy Awards,32
+150,Animated Feature Film,2005,True,Academy Awards,33
+17,Animated Feature Film,2006,False,Academy Awards,34
+83,Animated Feature Film,2006,True,Academy Awards,35
+105,Animated Feature Film,2006,False,Academy Awards,36
+17,Music (Original Song),2006,False,Academy Awards,37
+183,Animated Feature Film,2007,False,Academy Awards,38
+9,Animated Feature Film,2007,True,Academy Awards,39
+155,Animated Feature Film,2007,False,Academy Awards,40
+9,Music (Original Score),2007,False,Academy Awards,41
+6376,Music (Original Song),2007,False,Academy Awards,42
+6376,Music (Original Song),2007,False,Academy Awards,43
+6376,Music (Original Song),2007,False,Academy Awards,44
+9,Sound Editing,2007,False,Academy Awards,45
+9,Sound Mixing,2007,False,Academy Awards,46
+9,Writing (Original Screenplay),2007,False,Academy Awards,47
+73,Animated Feature Film,2008,False,Academy Awards,48
+28,Animated Feature Film,2008,False,Academy Awards,49
+5,Animated Feature Film,2008,True,Academy Awards,50
+299,Foreign Language Film,2008,False,Academy Awards,51
+5,Music (Original Score),2008,False,Academy Awards,52
+5,Music (Original Song),2008,False,Academy Awards,53
+5,Sound Editing,2008,False,Academy Awards,54
+5,Sound Mixing,2008,False,Academy Awards,55
+5,Writing (Original Screenplay),2008,False,Academy Awards,56
+52,Animated Feature Film,2009,False,Academy Awards,57
+82,Animated Feature Film,2009,False,Academy Awards,58
+79,Animated Feature Film,2009,False,Academy Awards,59
+382,Animated Feature Film,2009,False,Academy Awards,60
+2,Animated Feature Film,2009,True,Academy Awards,61
+82,Music (Original Score),2009,False,Academy Awards,62
+2,Music (Original Score),2009,True,Academy Awards,63
+79,Music (Original Song),2009,False,Academy Awards,64
+79,Music (Original Song),2009,False,Academy Awards,65
+2,Best Picture,2009,False,Academy Awards,66
+2,Sound Editing,2009,False,Academy Awards,67
+2,Writing (Original Screenplay),2009,False,Academy Awards,68
+20,Animated Feature Film,2010,False,Academy Awards,69
+405,Animated Feature Film,2010,False,Academy Awards,70
+16,Animated Feature Film,2010,True,Academy Awards,71
+20,Music (Original Score),2010,False,Academy Awards,72
+26,Music (Original Song),2010,False,Academy Awards,73
+16,Music (Original Song),2010,True,Academy Awards,74
+16,Best Picture,2010,False,Academy Awards,75
+16,Sound Editing,2010,False,Academy Awards,76
+16,Writing (Adapted Screenplay),2010,False,Academy Awards,77
+685,Animated Feature Film,2011,False,Academy Awards,78
+698,Animated Feature Film,2011,False,Academy Awards,79
+61,Animated Feature Film,2011,False,Academy Awards,80
+109,Animated Feature Film,2011,False,Academy Awards,81
+66,Animated Feature Film,2011,True,Academy Awards,82
+80,Music (Original Score),2011,False,Academy Awards,83
+65,Music (Original Song),2011,False,Academy Awards,84
+18,Animated Feature Film,2012,True,Academy Awards,85
+126,Animated Feature Film,2012,False,Academy Awards,86
+151,Animated Feature Film,2012,False,Academy Awards,87
+279,Animated Feature Film,2012,False,Academy Awards,88
+22,Animated Feature Film,2012,False,Academy Awards,89
+57,Animated Feature Film,2013,False,Academy Awards,90
+27,Animated Feature Film,2013,False,Academy Awards,91
+399,Animated Feature Film,2013,False,Academy Awards,92
+10,Animated Feature Film,2013,True,Academy Awards,93
+135,Animated Feature Film,2013,False,Academy Awards,94
+1140,Foreign Language Film,2013,False,Academy Awards,95
+27,Music (Original Song),2013,False,Academy Awards,96
+10,Music (Original Song),2013,True,Academy Awards,97
+13,Animated Feature Film,2014,True,Academy Awards,98
+202,Animated Feature Film,2014,False,Academy Awards,99
+37,Animated Feature Film,2014,False,Academy Awards,100
+231,Animated Feature Film,2014,False,Academy Awards,101
+200,Animated Feature Film,2014,False,Academy Awards,102
+48,Music (Original Song),2014,False,Academy Awards,103
+197,Animated Feature Film,2015,False,Academy Awards,104
+705,Animated Feature Film,2015,False,Academy Awards,105
+1,Animated Feature Film,2015,True,Academy Awards,106
+236,Animated Feature Film,2015,False,Academy Awards,107
+194,Animated Feature Film,2015,False,Academy Awards,108
+1,Writing (Original Screenplay),2015,False,Academy Awards,109
+117,Animated Feature Film,2016,False,Academy Awards,110
+23,Animated Feature Film,2016,False,Academy Awards,111
+240,Animated Feature Film,2016,False,Academy Awards,112
+250,Animated Feature Film,2016,False,Academy Awards,113
+11,Animated Feature Film,2016,True,Academy Awards,114
+118,Music (Original Song),2016,False,Academy Awards,115
+23,Music (Original Song),2016,False,Academy Awards,116
+7855,Visual Effects,2016,True,Academy Awards,117
+117,Visual Effects,2016,False,Academy Awards,118
+56,Animated Feature Film,2017,False,Academy Awards,119
+334,Animated Feature Film,2017,False,Academy Awards,120
+4,Animated Feature Film,2017,True,Academy Awards,121
+136,Animated Feature Film,2017,False,Academy Awards,122
+153,Animated Feature Film,2017,False,Academy Awards,123
+4,Music (Original Song),2017,True,Academy Awards,124
+21,Animated Feature Film,2018,False,Academy Awards,125
+87,Animated Feature Film,2018,False,Academy Awards,126
+344,Animated Feature Film,2018,False,Academy Awards,127
+51,Animated Feature Film,2018,False,Academy Awards,128
+15,Animated Feature Film,2018,True,Academy Awards,129
+87,Music (Original Score),2018,False,Academy Awards,130
+8792,Visual Effects,2018,False,Academy Awards,131
+68,Animated Feature Film,2019,False,Academy Awards,132
+245,Animated Feature Film,2019,False,Academy Awards,133
+110,Animated Feature Film,2019,False,Academy Awards,134
+323,Animated Feature Film,2019,False,Academy Awards,135
+34,Animated Feature Film,2019,True,Academy Awards,136
+34,Music (Original Song),2019,False,Academy Awards,137
+36,Music (Original Song),2019,False,Academy Awards,138
+8980,Visual Effects,2019,False,Academy Awards,139
+69,Animated Feature Film,2020,False,Academy Awards,140
+241,Animated Feature Film,2020,False,Academy Awards,141
+443,Animated Feature Film,2020,False,Academy Awards,142
+33,Animated Feature Film,2020,True,Academy Awards,143
+274,Animated Feature Film,2020,False,Academy Awards,144
+33,Music (Original Score),2020,True,Academy Awards,145
+33,Sound,2020,False,Academy Awards,146
+39,Animated Feature Film,2021,True,Academy Awards,147
+560,Animated Feature Film,2021,False,Academy Awards,148
+45,Animated Feature Film,2021,False,Academy Awards,149
+141,Animated Feature Film,2021,False,Academy Awards,150
+63,Animated Feature Film,2021,False,Academy Awards,151
+560,Documentary (Feature),2021,False,Academy Awards,152
+560,International Feature Film,2021,False,Academy Awards,153
+39,Music (Original Score),2021,False,Academy Awards,154
+39,Music (Original Song),2021,False,Academy Awards,155
+148,Animated Feature Film,2022,True,Academy Awards,156
+496,Animated Feature Film,2022,False,Academy Awards,157
+59,Animated Feature Film,2022,False,Academy Awards,158
+235,Animated Feature Film,2022,False,Academy Awards,159
+86,Animated Feature Film,2022,False,Academy Awards,160
+2011,Animated Feature Film,2023,True,Academy Awards,161
+147,Animated Feature Film,2023,False,Academy Awards,162
+413,Animated Feature Film,2023,False,Academy Awards,163
+6039,Animated Feature Film,2023,False,Academy Awards,164
+88,Animated Feature Film,2023,False,Academy Awards,165
+4755,Animated Feature Film,2024,True,Academy Awards,166
+7410,Animated Feature Film,2024,False,Academy Awards,167
+7477,Animated Feature Film,2024,False,Academy Awards,168
+7063,Animated Feature Film,2024,False,Academy Awards,169
+7796,Animated Feature Film,2024,False,Academy Awards,170
+4755,International Feature Film,2024,False,Academy Awards,171
+7796,Music (Original Score),2024,False,Academy Awards,172
+7796,Sound,2024,False,Academy Awards,173
+6879,Animated Feature Film,2025,False,Academy Awards,174
+8850,Animated Feature Film,2025,False,Academy Awards,175
+6823,Animated Feature Film,2025,True,Academy Awards,176
+7767,Animated Feature Film,2025,False,Academy Awards,177
+7566,Animated Feature Film,2025,False,Academy Awards,178
+6823,Music (Original Song),2025,True,Academy Awards,179
+8,Best Animated Feature,2001,True,Annie Awards,180
+289,Best Animated Feature,2001,False,Annie Awards,181
+12,Best Animated Feature,2002,True,Annie Awards,182
+19,Best Animated Feature,2002,False,Annie Awards,183
+71,Best Animated Feature,2002,False,Annie Awards,184
+6,Best Animated Feature,2002,False,Annie Awards,185
+91,Best Animated Feature,2002,False,Annie Awards,186
+3,Best Animated Feature,2003,True,Annie Awards,187
+81,Best Animated Feature,2003,False,Annie Awards,188
+215,Best Animated Feature,2003,False,Annie Awards,189
+345,Best Animated Feature,2003,False,Annie Awards,190
+304,Best Animated Feature,2003,False,Annie Awards,191
+7,Best Animated Feature,2004,True,Annie Awards,192
+331,Best Animated Feature,2004,False,Annie Awards,193
+25,Best Animated Feature,2004,False,Annie Awards,194
+137,Best Animated Feature,2004,False,Annie Awards,195
+150,Best Animated Feature,2005,True,Annie Awards,196
+107,Best Animated Feature,2005,False,Annie Awards,197
+41,Best Animated Feature,2005,False,Annie Awards,198
+38,Best Animated Feature,2005,False,Annie Awards,199
+30,Best Animated Feature,2005,False,Annie Awards,200
+17,Best Animated Feature,2006,True,Annie Awards,201
+83,Best Animated Feature,2006,False,Annie Awards,202
+105,Best Animated Feature,2006,False,Annie Awards,203
+146,Best Animated Feature,2006,False,Annie Awards,204
+95,Best Animated Feature,2006,False,Annie Awards,205
+9,Best Animated Feature,2007,True,Annie Awards,206
+85,Best Animated Feature,2007,False,Annie Awards,207
+183,Best Animated Feature,2007,False,Annie Awards,208
+47,Best Animated Feature,2007,False,Annie Awards,209
+155,Best Animated Feature,2007,False,Annie Awards,210
+28,Best Animated Feature,2008,True,Annie Awards,211
+1105,Best Animated Feature,2008,False,Annie Awards,212
+73,Best Animated Feature,2008,False,Annie Awards,213
+299,Best Animated Feature,2008,False,Annie Awards,214
+2,Best Animated Feature,2009,True,Annie Awards,215
+74,Best Animated Feature,2009,False,Annie Awards,216
+52,Best Animated Feature,2009,False,Annie Awards,217
+82,Best Animated Feature,2009,False,Annie Awards,218
+79,Best Animated Feature,2009,False,Annie Awards,219
+382,Best Animated Feature,2009,False,Annie Awards,220
+20,Best Animated Feature,2010,True,Annie Awards,221
+14,Best Animated Feature,2010,False,Annie Awards,222
+405,Best Animated Feature,2010,False,Annie Awards,223
+26,Best Animated Feature,2010,False,Annie Awards,224
+16,Best Animated Feature,2010,False,Annie Awards,225
+66,Best Animated Feature,2011,True,Annie Awards,226
+80,Best Animated Feature,2011,False,Annie Awards,227
+229,Best Animated Feature,2011,False,Annie Awards,228
+49,Best Animated Feature,2011,False,Annie Awards,229
+685,Best Animated Feature,2011,False,Annie Awards,230
+698,Best Animated Feature,2011,False,Annie Awards,231
+61,Best Animated Feature,2011,False,Annie Awards,232
+109,Best Animated Feature,2011,False,Annie Awards,233
+65,Best Animated Feature,2011,False,Annie Awards,234
+957,Best Animated Feature,2011,False,Annie Awards,235
+22,Best Animated Feature,2012,True,Annie Awards,236
+18,Best Animated Feature,2012,False,Annie Awards,237
+126,Best Animated Feature,2012,False,Annie Awards,238
+42,Best Animated Feature,2012,False,Annie Awards,239
+151,Best Animated Feature,2012,False,Annie Awards,240
+279,Best Animated Feature,2012,False,Annie Awards,241
+798,Best Animated Feature,2012,False,Annie Awards,242
+64,Best Animated Feature,2012,False,Annie Awards,243
+10,Best Animated Feature,2013,True,Annie Awards,244
+57,Best Animated Feature,2013,False,Annie Awards,245
+27,Best Animated Feature,2013,False,Annie Awards,246
+399,Best Animated Feature,2013,False,Annie Awards,247
+536,Best Animated Feature,2013,False,Annie Awards,248
+32,Best Animated Feature,2013,False,Annie Awards,249
+135,Best Animated Feature,2013,False,Annie Awards,250
+37,Best Animated Feature,2014,True,Annie Awards,251
+13,Best Animated Feature,2014,False,Annie Awards,252
+149,Best Animated Feature,2014,False,Annie Awards,253
+202,Best Animated Feature,2014,False,Annie Awards,254
+1632,Best Animated Feature,2014,False,Annie Awards,255
+48,Best Animated Feature,2014,False,Annie Awards,256
+231,Best Animated Feature,2014,False,Annie Awards,257
+200,Best Animated Feature,2014,False,Annie Awards,258
+1,Best Animated Feature,2015,True,Annie Awards,259
+197,Best Animated Feature,2015,False,Annie Awards,260
+78,Best Animated Feature,2015,False,Annie Awards,261
+208,Best Animated Feature,2015,False,Annie Awards,262
+236,Best Animated Feature,2015,False,Annie Awards,263
+11,Best Animated Feature,2016,True,Annie Awards,264
+24,Best Animated Feature,2016,False,Annie Awards,265
+117,Best Animated Feature,2016,False,Annie Awards,266
+76,Best Animated Feature,2016,False,Annie Awards,267
+23,Best Animated Feature,2016,False,Annie Awards,268
+4,Best Animated Feature,2017,True,Annie Awards,269
+56,Best Animated Feature,2017,False,Annie Awards,270
+257,Best Animated Feature,2017,False,Annie Awards,271
+77,Best Animated Feature,2017,False,Annie Awards,272
+58,Best Animated Feature,2017,False,Annie Awards,273
+15,Best Animated Feature,2018,True,Annie Awards,274
+337,Best Animated Feature,2018,False,Annie Awards,275
+21,Best Animated Feature,2018,False,Annie Awards,276
+87,Best Animated Feature,2018,False,Annie Awards,277
+51,Best Animated Feature,2018,False,Annie Awards,278
+110,Best Animated Feature,2019,True,Annie Awards,279
+68,Best Animated Feature,2019,False,Annie Awards,280
+323,Best Animated Feature,2019,False,Annie Awards,281
+34,Best Animated Feature,2019,False,Annie Awards,282
+33,Best Animated Feature,2020,True,Annie Awards,283
+112,Best Animated Feature,2020,False,Annie Awards,284
+69,Best Animated Feature,2020,False,Annie Awards,285
+171,Best Animated Feature,2020,False,Annie Awards,286
+307,Best Animated Feature,2020,False,Annie Awards,287
+141,Best Animated Feature,2021,True,Annie Awards,288
+39,Best Animated Feature,2021,False,Annie Awards,289
+45,Best Animated Feature,2021,False,Annie Awards,290
+63,Best Animated Feature,2021,False,Annie Awards,291
+98,Best Animated Feature,2021,False,Annie Awards,292
+148,Best Animated Feature,2022,True,Annie Awards,293
+59,Best Animated Feature,2022,False,Annie Awards,294
+235,Best Animated Feature,2022,False,Annie Awards,295
+86,Best Animated Feature,2022,False,Annie Awards,296
+611,Best Animated Feature,2022,False,Annie Awards,297
+88,Best Animated Feature,2023,True,Annie Awards,298
+2011,Best Animated Feature,2023,False,Annie Awards,299
+413,Best Animated Feature,2023,False,Annie Awards,300
+352,Best Animated Feature,2023,False,Annie Awards,301
+360,Best Animated Feature,2023,False,Annie Awards,302
+7796,Best Animated Feature,2024,True,Annie Awards,303
+7410,Best Animated Feature,2024,False,Annie Awards,304
+7394,Best Animated Feature,2024,False,Annie Awards,305
+6872,Best Animated Feature,2024,False,Annie Awards,306
+9302,Best Animated Feature,2024,False,Annie Awards,307
+7063,Best Animated Feature,2024,False,Annie Awards,308
+6823,Best Animated Feature,2025,True,Annie Awards,309
+8850,Best Animated Feature,2025,False,Annie Awards,310
+7767,Best Animated Feature,2025,False,Annie Awards,311
+7823,Best Animated Feature,2025,False,Annie Awards,312
+7566,Best Animated Feature,2025,False,Annie Awards,313
+963,Best Independent Feature,2015,False,Annie Awards,314
+221,Best Independent Feature,2015,False,Annie Awards,315
+194,Best Independent Feature,2015,False,Annie Awards,316
+250,Best Independent Feature,2016,True,Annie Awards,317
+869,Best Independent Feature,2016,False,Annie Awards,318
+944,Best Independent Feature,2016,False,Annie Awards,319
+29,Best Independent Feature,2016,False,Annie Awards,320
+240,Best Independent Feature,2016,False,Annie Awards,321
+334,Best Independent Feature,2017,True,Annie Awards,322
+612,Best Independent Feature,2017,False,Annie Awards,323
+415,Best Independent Feature,2017,False,Annie Awards,324
+991,Best Independent Feature,2017,False,Annie Awards,325
+153,Best Independent Feature,2017,False,Annie Awards,326
+344,Best Independent Feature,2018,True,Annie Awards,327
+928,Best Independent Feature,2018,False,Annie Awards,328
+602,Best Independent Feature,2018,False,Annie Awards,329
+1568,Best Independent Feature,2018,False,Annie Awards,330
+245,Best Independent Feature,2019,True,Annie Awards,331
+1042,Best Independent Feature,2019,False,Annie Awards,332
+1050,Best Independent Feature,2019,False,Annie Awards,333
+658,Best Independent Feature,2019,False,Annie Awards,334
+170,Best Independent Feature,2019,False,Annie Awards,335
+274,Best Independent Feature,2020,True,Annie Awards,336
+443,Best Independent Feature,2020,False,Annie Awards,337
+1676,Best Independent Feature,2020,False,Annie Awards,338
+590,Best Independent Feature,2020,False,Annie Awards,339
+560,Best Independent Feature,2021,True,Annie Awards,340
+377,Best Independent Feature,2021,False,Annie Awards,341
+1427,Best Independent Feature,2021,False,Annie Awards,342
+1401,Best Independent Feature,2021,False,Annie Awards,343
+571,Best Independent Feature,2021,False,Annie Awards,344
+496,Best Independent Feature,2022,True,Annie Awards,345
+1926,Best Independent Feature,2022,False,Annie Awards,346
+1293,Best Independent Feature,2022,False,Annie Awards,347
+1120,Best Independent Feature,2022,False,Annie Awards,348
+1177,Best Independent Feature,2022,False,Annie Awards,349
+6039,Best Independent Feature,2023,True,Annie Awards,350
+1677,Best Independent Feature,2023,False,Annie Awards,351
+2940,Best Independent Feature,2023,False,Annie Awards,352
+3603,Best Independent Feature,2023,False,Annie Awards,353
+3055,Best Independent Feature,2023,False,Annie Awards,354
+4755,Best Independent Feature,2024,True,Annie Awards,355
+3113,Best Independent Feature,2024,False,Annie Awards,356
+4927,Best Independent Feature,2024,False,Annie Awards,357
+7946,Best Independent Feature,2024,False,Annie Awards,358
+4931,Best Independent Feature,2024,False,Annie Awards,359
+7477,Best Independent Feature,2024,False,Annie Awards,360
+6879,Best Independent Feature,2025,True,Annie Awards,361
+8422,Best Independent Feature,2025,False,Annie Awards,362
+6802,Best Independent Feature,2025,False,Annie Awards,363
+7733,Best Independent Feature,2025,False,Annie Awards,364
+8255,Best Independent Feature,2025,False,Annie Awards,365
+83,Best Animated Film,2006,True,BAFTA,366
+17,Best Animated Film,2006,False,BAFTA,367
+113,Best Animated Film,2006,False,BAFTA,368
+9,Best Animated Film,2007,True,BAFTA,369
+40,Best Animated Film,2007,False,BAFTA,370
+47,Best Animated Film,2007,False,BAFTA,371
+183,Best Animated Film,2008,False,BAFTA,372
+299,Best Animated Film,2008,False,BAFTA,373
+2,Best Animated Film,2009,True,BAFTA,374
+52,Best Animated Film,2009,False,BAFTA,375
+82,Best Animated Film,2009,False,BAFTA,376
+16,Best Animated Film,2010,True,BAFTA,377
+14,Best Animated Film,2010,False,BAFTA,378
+20,Best Animated Film,2010,False,BAFTA,379
+66,Best Animated Film,2011,True,BAFTA,380
+80,Best Animated Film,2011,False,BAFTA,381
+229,Best Animated Film,2011,False,BAFTA,382
+18,Best Animated Film,2012,True,BAFTA,383
+126,Best Animated Film,2012,False,BAFTA,384
+151,Best Animated Film,2012,False,BAFTA,385
+10,Best Animated Film,2013,True,BAFTA,386
+27,Best Animated Film,2013,False,BAFTA,387
+32,Best Animated Film,2013,False,BAFTA,388
+48,Best Animated Film,2014,True,BAFTA,389
+13,Best Animated Film,2014,False,BAFTA,390
+202,Best Animated Film,2014,False,BAFTA,391
+1,Best Animated Film,2015,True,BAFTA,392
+31,Best Animated Film,2015,False,BAFTA,393
+236,Best Animated Film,2015,False,BAFTA,394
+117,Best Animated Film,2016,True,BAFTA,395
+24,Best Animated Film,2016,False,BAFTA,396
+23,Best Animated Film,2016,False,BAFTA,397
+11,Best Animated Film,2016,False,BAFTA,398
+4,Best Animated Film,2017,True,BAFTA,399
+153,Best Animated Film,2017,False,BAFTA,400
+15,Best Animated Film,2018,True,BAFTA,401
+21,Best Animated Film,2018,False,BAFTA,402
+87,Best Animated Film,2018,False,BAFTA,403
+110,Best Animated Film,2019,True,BAFTA,404
+443,Best Animated Film,2019,False,BAFTA,405
+34,Best Animated Film,2019,False,BAFTA,406
+33,Best Animated Film,2020,True,BAFTA,407
+69,Best Animated Film,2020,False,BAFTA,408
+274,Best Animated Film,2020,False,BAFTA,409
+39,Best Animated Film,2021,True,BAFTA,410
+560,Best Animated Film,2021,False,BAFTA,411
+45,Best Animated Film,2021,False,BAFTA,412
+141,Best Animated Film,2021,False,BAFTA,413
+148,Best Animated Film,2022,True,BAFTA,414
+496,Best Animated Film,2022,False,BAFTA,415
+59,Best Animated Film,2022,False,BAFTA,416
+86,Best Animated Film,2022,False,BAFTA,417
+2011,Best Animated Film,2023,True,BAFTA,418
+9233,Best Animated Film,2023,False,BAFTA,419
+147,Best Animated Film,2023,False,BAFTA,420
+88,Best Animated Film,2023,False,BAFTA,421
+7063,Best Animated Film,2024,True,BAFTA,422
+4755,Best Animated Film,2024,False,BAFTA,423
+7410,Best Animated Film,2024,False,BAFTA,424
+7796,Best Animated Film,2024,False,BAFTA,425
+7566,Best Animated Film,2025,True,BAFTA,426
+8850,Best Animated Film,2025,False,BAFTA,427
+7767,Best Animated Film,2025,False,BAFTA,428
