@@ -1,0 +1,41 @@
+film_id,title,release_year,animation_technique,visual_style
+1,Inside Out,2015,CGI,Conventional 3D
+4,Coco,2017,CGI,Conventional 3D
+10,Frozen,2013,CGI,Conventional 3D
+11,Zootopia,2016,CGI,Conventional 3D
+15,Spider-Man: Into the Spider-Verse,2018,Mixed Animation,Graphic / Comic Book
+16,Toy Story 3,2010,CGI,Conventional 3D
+20,How to Train Your Dragon,2010,CGI,Conventional 3D
+29,Your Name.,2016,Unknown,Anime
+36,Frozen II,2019,Unknown,Conventional 3D
+39,Encanto,2021,CGI,Conventional 3D
+45,Luca,2021,CGI,Conventional 3D
+59,Puss in Boots: The Last Wish,2022,CGI,Painterly / Illustrative
+87,Isle of Dogs,2018,Stop-Motion,Handcrafted / Textured
+88,Spider-Man: Across the Spider-Verse,2023,Mixed Animation,Graphic / Comic Book
+110,Klaus,2019,Mixed Animation,Painterly / Illustrative
+117,Kubo and the Two Strings,2016,Mixed Animation,Handcrafted / Textured
+132,Dragon Ball Super: Broly,2018,2D Animation,Anime
+135,The Wind Rises,2013,Unknown,Anime
+141,The Mitchells vs. the Machines,2021,CGI,Graphic / Comic Book
+148,Guillermo del Toro's Pinocchio,2022,Stop-Motion,Handcrafted / Textured
+151,ParaNorman,2012,Stop-Motion,Handcrafted / Textured
+153,Loving Vincent,2017,2D Animation,Painterly / Illustrative
+170,Weathering with You,2019,Unknown,Anime
+190,The Bad Guys,2022,CGI,Graphic / Comic Book
+200,The Tale of The Princess Kaguya,2013,Unknown,Painterly / Illustrative
+231,Song of the Sea,2014,2D Animation,Painterly / Illustrative
+274,Wolfwalkers,2020,2D Animation,Painterly / Illustrative
+321,Winnie the Pooh,2011,2D Animation,Traditional / Hand-drawn
+323,Missing Link,2019,Stop-Motion,Handcrafted / Textured
+334,The Breadwinner,2017,2D Animation,Painterly / Illustrative
+352,Suzume,2022,2D Animation,Anime
+360,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,Mixed Animation,Graphic / Comic Book
+399,Ernest & Celestine,2012,2D Animation,Painterly / Illustrative
+413,Nimona,2023,CGI,Graphic / Comic Book
+624,The Bob's Burgers Movie,2022,2D Animation,Traditional / Hand-drawn
+2011,The Boy and the Heron,2023,2D Animation,Anime
+7063,Wallace & Gromit: Vengeance Most Fowl,2024,Stop-Motion,Handcrafted / Textured
+7410,Inside Out 2,2024,CGI,Conventional 3D
+7477,Memoir of a Snail,2024,Stop-Motion,Handcrafted / Textured
+7796,The Wild Robot,2024,CGI,Painterly / Illustrative
