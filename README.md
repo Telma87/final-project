@@ -2,6 +2,8 @@
 
 *Using historical industry trends to inform the future of animated film production.*
 
+**Interactive dashboards:** [Explore Beyond Disney on Tableau Public](https://public.tableau.com/app/profile/telma.guerreiro/viz/Book1_17969122819400/VisualStyle)
+
 ## Business Context
 
 The animation industry has undergone significant technological,
@@ -246,7 +248,7 @@ Selected missing budgets and revenues are supplemented using The Numbers and Box
 ### Data Availability
 
 Raw files are excluded from Git because of size and third-party usage conditions.
-See [Data Sources and Access Instructions](data/README.md) for filenames and download instructions. The linked Oscar dataset above is the comparison dataset.
+See [Data Sources and Access Instructions](data/README.md) for filenames and download instructions. Both Academy Awards CSV files are documented in the source instructions.
 The original TMDB version 11 snapshot should be used where available.
 All derived files, backups and packaged workbooks remain subject to source redistribution conditions; educational use alone does not grant publication rights.
 
@@ -825,7 +827,7 @@ Award-recognised films (n=14) have higher mean IMDb ratings (7.02 vs 6.28), but
 lower median average hours per observed period (16.87M vs 26.74M, n=8 without
 matched nominations). Unequal exposure limits direct comparisons.
 
-### Preliminary Strategic Recommendations
+### Strategic Recommendations
 
 Investigate a stylised CGI family adventure with comedic elements, using a
 historical high-budget range (over $50M up to $100M) as an initial planning
@@ -837,17 +839,27 @@ with revenue. Test audience demand, creative feasibility, production costs,
 marketing and distribution economics before committing funds. These are
 historically informed opportunities, not predictions for 2030–2031.
 
-### Tableau Development
+### Tableau Dashboards
 
-Three dashboard themes are planned: Industry & Commercial Performance,
-Creative & Artistic Performance, and Streaming & Audience Engagement.
-The four KPI sheets, annual activity line chart and two budget comparison
-charts are completed. Remaining charts, dashboard assembly and presentation
-are in progress. No public dashboard link is claimed yet.
+[Explore the published workbook on Tableau Public](https://public.tableau.com/app/profile/telma.guerreiro/viz/Book1_17969122819400/VisualStyle).
+
+The workbook contains three complementary dashboards:
+
+| Dashboard | Analytical purpose |
+| --- | --- |
+| Market & Investment | Recorded film activity, financial KPIs, commercial performance and award recognition by budget |
+| Studios & Genres | Studio commercial and artistic positioning, studio recognition and genre commercial performance |
+| Creative & Artistic | Animation technique evolution, technique-specific commercial and artistic comparisons, and the visual style case study |
+
+The dashboards use separate analytical data sources to preserve their levels of detail. Financial comparisons use complete financial records; sample sizes and coverage limitations remain essential to interpretation. Revenue-to-budget ratios are expressed as multiples (x): 2.64x means reported worldwide revenue is 2.64 times production budget, not a profit or ROI measure.
+
+The supplementary Netflix streaming analysis remains in Notebook 08d and the presentation; it is not a fourth Tableau dashboard. Python provides the exploratory analysis and static visualisations, while Tableau supports interactive exploration.
+
+The public link is supplied by the project author. Third-party data usage and redistribution conditions remain applicable to published workbooks.
 
 ## Project Status
 
-In development.
+Analysis and Tableau dashboards completed; presentation prepared for final rehearsal.
 
 - [x] Business problem definition
 - [x] Data acquisition
@@ -868,9 +880,9 @@ In development.
 - [x] Streaming engagement case study
 - [x] Exploratory data analysis
 - [x] Tableau analytical dataset exports
-- [ ] Tableau dashboard (in progress)
-- [ ] Final business recommendations (preliminary findings documented)
-- [ ] Final presentation
+- [x] Tableau dashboards and Tableau Public publication
+- [x] Evidence-based business recommendations
+- [ ] Final presentation rehearsal and delivery
 
 ### Development Log
 
@@ -932,4 +944,6 @@ In development.
 
 - Completed the industry activity and budget performance worksheets in Tableau.
 - Updated project documentation, final analytical coverage and limitations.
-- Dashboard assembly, final presentation and recommendations remain in progress.
+- Completed the Market & Investment, Studios & Genres and Creative & Artistic dashboards and published the workbook on Tableau Public.
+- Retained streaming analysis in Python and the presentation rather than creating a fourth dashboard.
+- Prepared the presentation and documented strategic recommendations; final rehearsal and delivery remain pending.
