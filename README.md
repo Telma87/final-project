@@ -53,7 +53,7 @@ vary across different animation techniques and visual styles?
 
 ## Definition of Success
 
-The project considers two complementary dimensions of success:
+The project considers commercial success and artistic recognition as its two primary objectives, complemented by audience reception and streaming engagement.
 
 ### Commercial Success
 
@@ -71,6 +71,12 @@ The project considers two complementary dimensions of success:
 An award nomination is considered a form of artistic
 recognition, regardless of whether it results in a win.
 
+### Audience Reception and Engagement
+
+- IMDb ratings and vote counts (TMDB ratings as supplementary context).
+- Netflix viewing hours and reported views, analysed separately from theatrical revenue.
+- Sustained and seasonal catalogue engagement.
+
 ## Analytical Objectives
 
 ### Market and Competitive Evolution
@@ -78,7 +84,7 @@ recognition, regardless of whether it results in a win.
 - Analyse the evolution of the animation industry between
   2001 and 2025.
 - Investigate changes in studio competition, production
-  volume and box office share.
+  volume and commercial performance.
 - Identify established, emerging and declining trends.
 
 ### Commercial Performance
@@ -109,6 +115,12 @@ recognition, regardless of whether it results in a win.
 - Explore genres and audience reception; source material remains subject
   to data availability.
 
+### Distribution and Streaming
+
+- Compare selected Netflix animated films across six semi-annual reporting periods (2023–2025).
+- Explore breakout success, sustained engagement and seasonality.
+- Distinguish audience engagement from financial returns.
+
 ## Expected Business Value
 
 The project aims to provide evidence-based recommendations
@@ -131,10 +143,11 @@ predict future movie performance.
 - Expected film release: 2030–2031
 - Project track: Track B - Business Analytics
 
-The integrated population contains 9,326 films from TMDB and IMDb,
+The final corrected population contains 9,292 films from TMDB and IMDb,
 including eligible theatrical, television and direct-to-video productions.
 The visual style case study covers 40 selected films released between
 2010 and 2024, within the planned 2010–2025 selection window.
+The supplementary Netflix case study covers 22 selected films observed during 2023–2025.
 
 
 ## Technologies
@@ -153,6 +166,12 @@ The visual style case study covers 40 selected films released between
 - Tableau
 - Git and GitHub
 - Conda
+- Matplotlib and Seaborn
+- openpyxl
+
+Python is the primary analytical tool. Web scraping supplements the source
+datasets; MySQL is used for relational storage, integrity and validation,
+not to duplicate Python EDA. Tableau communicates findings interactively.
 
 ## Data Sources
 
@@ -164,17 +183,23 @@ sources.
 
 - [TMDB Movies Dataset](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies)
 
-Provides movie titles, release dates, genres, production
-companies, production countries, budgets, worldwide revenue
+Provides movie titles, release dates, genres, production companies, production countries, budgets, worldwide revenue
 and audience ratings.
 
 ### Academy Awards
 
-- [The Oscar Award Dataset](https://www.kaggle.com/datasets/unanimad/the-oscar-award)
+- [The Oscar Award, 1927–2026 — Unanimad, Kaggle](https://www.kaggle.com/datasets/unanimad/the-oscar-award)
 
-Two award datasets are compared during data preparation.
-The more detailed dataset is selected as the primary source
-due to its IMDb identifiers and additional nomination details.
+The dataset contains two files:
+
+- `the_oscar_award.csv`: simplified historical award records.
+- `full_data.csv`: comprehensive award records with additional   nomination details and film identifiers.
+
+Both files were compared during initial data preparation. The more comprehensive `full_data.csv` was selected as the primary analytical source due to its IMDb identifiers and additional nomination details.
+
+The original data originates from the Academy Awards official database:
+
+- [Academy Awards Database](https://awardsdatabase.oscars.org/)
 
 ### IMDb
 
@@ -182,51 +207,56 @@ due to its IMDb identifiers and additional nomination details.
 
 The following datasets are used:
 
-- `title.basics.tsv`: title classifications, release years,
-  runtimes and genres.
+- `title.basics.tsv`: title classifications, release years,   runtimes and genres.
 - `title.ratings.tsv`: audience ratings and vote counts.
 
-IMDb identifiers are used to connect movie metadata,
-audience ratings and Academy Award records.
+IMDb identifiers are used to connect movie metadata, audience ratings and Academy Award records.
 
 ### Annie Awards
 
-Nomination and winner records are collected from Wikipedia
-using web scraping.
+Nomination and winner records are collected from Wikipedia using web scraping.
 
 - [Best Animated Feature](https://en.wikipedia.org/wiki/Annie_Award_for_Best_Animated_Feature)
 - [Best Animated Feature – Independent](https://en.wikipedia.org/wiki/Annie_Award_for_Best_Animated_Feature_%E2%80%93_Independent)
 
-The Independent Feature category provides additional
-recognition of independent animated productions.
+The Independent Feature category provides additional recognition of independent animated productions.
 
 ### BAFTA
 
 - [BAFTA Award for Best Animated Film](https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Animated_Film)
 
-Nomination and winner records are collected from Wikipedia
-to provide an additional perspective on artistic recognition
-from the British film industry.
+Nomination and winner records are collected from Wikipedia to provide an additional perspective on artistic recognition from the British film industry.
 
 ### Animation Techniques
 
 - [Wikipedia — lists of animated feature films](https://en.wikipedia.org/wiki/Lists_of_animated_feature_films)
 - Annual lists for 2001–2025 (e.g. [2025](https://en.wikipedia.org/wiki/List_of_animated_feature_films_of_2025)).
 
-Animation technique labels and supporting production information are
-collected from annual film tables. Visual styles are separately assigned
-through manual analytical classification of selected films.
+Animation technique labels and supporting production information are collected from annual film tables. Visual styles are separately assigned through manual analytical classification of selected films.
+
+### Netflix Streaming Engagement
+
+Six official [Netflix engagement reports](https://about.netflix.com/en/news/what-we-watched-a-netflix-engagement-report) cover January 2023 to December 2025.
+Comprehensive semi-annual reporting began in 2023; earlier weekly rankings are not combined with these reports because their coverage differs.
+
+### Financial Enrichment
+
+Selected missing budgets and revenues are supplemented using The Numbers and Box Office Mojo. Film-specific source URLs and collection dates are recorded in the enrichment log; source estimates have not all been independently verified.
+
+### Data Availability
+
+Raw files are excluded from Git because of size and third-party usage conditions.
+See [Data Sources and Access Instructions](data/README.md) for filenames and download instructions. The linked Oscar dataset above is the comparison dataset.
+The original TMDB version 11 snapshot should be used where available.
+All derived files, backups and packaged workbooks remain subject to source redistribution conditions; educational use alone does not grant publication rights.
 
 ## Data Preparation
 
 ### Initial Data Exploration
 
-The original datasets are inspected to understand their
-structure, dimensions, data types, available variables
-and potential relationships.
+The original datasets are inspected to understand their structure, dimensions, data types, available variables and potential relationships.
 
-IMDb identifiers are identified as the primary connection
-between the movie and Academy Awards datasets.
+IMDb identifiers are identified as the primary connection between the movie and Academy Awards datasets.
 
 ### TMDB Cleaning
 
@@ -355,7 +385,7 @@ BAFTA and animation technique records are linked by normalised titles
 and years, allowing a one-year difference while prioritising exact
 year matches. Ambiguous matches are not assigned automatically.
 
-| Integrated measure | Records / films |
+| Integrated measure (before manual review and enrichment) | Records / films |
 | --- | ---: |
 | Films | 9,326 |
 | Matched nominations | 428 |
@@ -378,19 +408,23 @@ without replacing their constraints.
 
 ![Entity-Relationship Diagram](figures/erd.png)
 
-| Table | Primary key | Records |
+| Table | Primary key | Final records |
 | --- | --- | ---: |
-| films | film_id | 9,326 |
-| studios | studio_id | 4,036 |
+| films | film_id | 9,292 |
+| studios | studio_id | 4,029 |
 | genres | genre_id | 23 |
-| film_studios | film_id, studio_id | 10,828 |
-| film_genres | film_id, genre_id | 23,672 |
+| film_studios | film_id, studio_id | 10,799 |
+| film_genres | film_id, genre_id | 23,574 |
 | nominations | nomination_id | 428 |
-| **Total** | | **48,313** |
+| **Total** | | **48,145** |
 
 Primary keys, composite keys, foreign keys and imported record counts
 are validated. External IMDb and TMDB identifiers are unique when
 available. The database is named `beyond_disney`.
+
+- film 1:N nominations;
+- films N:M studios via film_studios;
+- films N:M genres via film_genres
 
 ## Visual Style Case Study
 
@@ -412,11 +446,82 @@ production classifications.
 | Traditional / Hand-drawn | 2 |
 | **Total** | **40** |
 
-All 40 films have IMDb ratings; 26 have both budget and revenue.
+All 40 films have IMDb ratings; 28 have both budget and revenue after financial enrichment.
 Five have unknown animation technique labels. Visual style is
 retained separately from technique, and unclassified films remain null.
 The classifications are exported to `data/clean/visual_styles.csv`
 and incorporated into `data/relational/films.csv` and MySQL.
+
+## Manual Data Quality Review and Financial Enrichment
+
+Initial EDA identified questionable film identities, episodic compilations,
+probable duplicates and implausible financial records. Notebook 08b excludes
+34 records: three confirmed ineligible, two probable duplicates and 29
+unverified records excluded conservatively. These exclusions are not proof
+that all unverified titles are invalid. The film `10+2: The Great Secret`
+is retained provisionally (release year discrepancy unresolved), with its
+unreliable budget and revenue set to missing. Unused studio records and
+associated junction rows are removed. All 428 award records and 40 style
+classifications are preserved. MySQL and relational CSVs are synchronised.
+
+Notebook 08c identifies 151 enrichment candidates based on awards, popularity,
+visual style and franchise relevance. Fifteen are researched; only missing
+values are supplemented. Different source coverage is documented, including
+conflicting worldwide revenue figures for Mars Express. Enrichment is targeted,
+not exhaustive, and may introduce selection bias.
+
+| Financial coverage | After review | After enrichment |
+| --- | ---: | ---: |
+| Budget | 700 | 708 |
+| Revenue | 790 | 804 |
+| Both | 419 | 428 |
+
+Audit records in `data/audit/` include `excluded_films.csv`,
+`financial_corrections.csv`, `correction_summary.csv`,
+`financial_enrichment_candidates.csv`, `financial_enrichment_log.csv` and
+`financial_enrichment_summary.csv`. The `pre_review/` and `pre_enrichment/`
+backups preserve intermediate inputs for reproducibility.
+
+## Streaming Engagement Case Study
+
+Notebook 08d combines six Netflix reports into 63,047 cleaned title-period
+records (the first report includes television). Exact normalised title matching
+and manual disambiguation identify 22 selected films and 109 film-period
+observations. Hours viewed are available across all six periods; reported views
+and runtimes are unavailable for 2023 H1. Netflix release dates are not treated
+as original theatrical release dates. Missing observations are not zero.
+The analysis uses a purposive sample, not the full Netflix animation catalogue.
+Film-level and period-level outputs remain supplementary CSVs, outside MySQL.
+
+## Exploratory Data Analysis
+
+Notebook 09 uses the corrected and enriched relational CSVs, aggregating awards
+before joining to preserve one row per film. Studio and genre associations are
+analysed separately. The EDA uses descriptive statistics, distributions,
+correlations, group comparisons and a sensitivity analysis, not predictive modelling.
+
+| Indicator | Available films | Coverage |
+| --- | ---: | ---: |
+| Production budget | 708 | 7.62% |
+| Worldwide revenue | 804 | 8.65% |
+| Both financial values | 428 | 4.61% |
+| IMDb rating | 5,832 | 62.76% |
+| TMDB rating | 4,229 | 45.51% |
+| Linked production studio | 4,400 | 47.35% |
+| Known animation technique | 1,727 | 18.59% |
+| Visual style | 40 | 0.43% |
+
+Seven analytical CSVs are exported to `data/tableau/`:
+
+| Dataset | Rows | Grain |
+| --- | ---: | --- |
+| film_analysis.csv | 9,292 | Film |
+| studio_analysis.csv | 10,799 | Studio–film |
+| genre_analysis.csv | 23,574 | Genre–film |
+| studio_benchmarks.csv | 14 | Studio |
+| award_records.csv | 428 | Nomination |
+| streaming_engagement.csv | 109 | Film–period |
+| streaming_summary.csv | 22 | Film |
 
 ## Data Quality and Limitations
 
@@ -432,8 +537,8 @@ preliminary dataset, before integration:
 - 772 records contain both revenue and production company
   information.
 
-After integration, 428 of 9,326 films (4.59%) have both budget and
-revenue. IMDb-only additions do not provide financial information.
+After review and enrichment, 428 of 9,292 films (4.61%) have both budget and
+revenue. IMDb-only additions did not originally provide financial information.
 Recent years are particularly affected by outdated TMDB coverage.
 Films with missing financial information are retained for non-financial
 analysis. Financial comparisons use available records and disclose
@@ -487,7 +592,7 @@ that a film was eligible but unsuccessful.
 Animation techniques, visual styles and source material
 are not consistently available in the original datasets.
 
-Known animation techniques cover 1,727 films (18.52% of the integrated
+Known animation techniques cover 1,727 films (18.59% of the final
 population). The generic Computer label is grouped under CGI as a working
 assumption, not proof of exclusively 3D production. Technique trends
 must be interpreted within the classified subset.
@@ -501,18 +606,48 @@ The analysis identifies historical associations and trends
 rather than causal relationships or guaranteed future
 commercial outcomes.
 
+### Further Analytical Limitations
+
+- Financial values are nominal USD, not inflation-adjusted; ratios exclude marketing,
+  distribution, exhibitor shares and streaming income. Some streaming-first films
+  have partial theatrical revenues only. Original estimates may be unreliable.
+- Sensitivity filtering (budget at least $100,000 and revenue at least $10,000)
+  removes 24 films without changing the budget-category ranking. It does not
+  validate individual records or establish definitive eligibility criteria.
+- Recorded release counts reflect database coverage as well as industry activity.
+  Technique coverage varies by period (16.06–24.02%).
+- Studio and genre memberships overlap: portfolio metrics are not exclusive
+  studio profits or market shares. Ratings reflect participating users rather
+  than verified target audiences. Financial, rating and award samples differ.
+- Award eligibility, promotional resources, release reach, budget and franchise
+  popularity may confound comparisons. Absence of matched nominations is not
+  proof of absence of artistic merit. Award organisations have unequal coverage.
+- The visual style sample is subjective and highly selected (36 of 40 films have
+  matched nominations). The Anime financial group has only two films and an
+  extreme reported ratio of about 125x for Dragon Ball Super: Broly; its median
+  is unsuitable as a reliable investment benchmark.
+- Netflix alone is not representative of streaming. Unequal availability, release
+  timing, catalogue changes and reporting periods affect engagement. Views are
+  not unique viewers or financial returns; pre-2023 lifetime viewing is unknown.
+  Only five streaming sample films have style classifications.
+- Thresholds for genre, studio and technique comparisons are exploratory, not
+  statistical guarantees. No causal conclusions or forecasts are made.
+
 ## Project Structure
 
     final-project/
     ├── data/
     │   ├── raw/
     │   ├── clean/
-    │   └── relational/
+    │   ├── relational/
+    │   ├── audit/
+    │   ├── tableau/
+    │   └── README.md
     ├── notebooks/
     ├── figures/
     ├── slides/
     ├── sql_scripts/
-    ├── dashboard/
+    ├── tableau/             # Tableau workbook
     ├── environment.yml
     ├── .gitignore
     └── README.md
@@ -530,7 +665,10 @@ commercial outcomes.
 | `06_data_integration.ipynb` | Dataset integration and final film validation |
 | `07_preparing_relational_tables.ipynb` | Relational tables, MySQL import and validation |
 | `08_visual_style_classification.ipynb` | Visual style case study and database update |
-| `09_exploratory_data_analysis.ipynb` | Planned exploratory data analysis |
+| `08b_manual_data_quality_review.ipynb` | Manual corrections and audit trail |
+| `08c_financial_data_enrichment.ipynb` | Targeted financial research and synchronisation |
+| `08d_streaming_engagement.ipynb` | Supplementary Netflix case study |
+| `09_exploratory_data_analysis.ipynb` | Completed EDA and Tableau exports |
 
 Raw datasets are stored separately from cleaned datasets
 to preserve the original source information.
@@ -578,8 +716,23 @@ the notebooks in JupyterLab.
 8. Run Notebook 08 to apply visual style classifications. The mapping
    uses generated film identifiers; verify that these still correspond
    to the intended titles before applying it to a rebuilt dataset.
-9. Run `sql_scripts/validate.sql` to verify the populated database,
-   if saved locally.
+9. Verify the pre-review snapshot matches the rebuilt data before running 08b.
+   Notebook 08b reads `data/audit/pre_review/`; Notebook 08c reads the
+   `pre_enrichment/films.csv` snapshot. Both apply film-ID-specific changes.
+   If rebuilding from newer sources, review all ID/title mappings and regenerate
+   the relevant backups deliberately; do not blindly reuse old snapshots.
+10. Run 08b and 08c in order against the appropriate pre-correction database;
+    verify the final relational counts and run `sql_scripts/validate.sql`.
+11. Run 08d with the six Netflix workbooks, then 09 to generate the EDA and
+    Tableau exports.
+12. Open Tableau and connect the exported CSVs as separate data sources, keeping
+    their grains distinct. For EDA alone, start with the final relational CSVs
+    and the two streaming outputs (where access is permitted); no MySQL connection
+    is needed for Notebook 09.
+
+The saved notebook outputs document the original analysis snapshot. Full
+reproduction requires source access, matching versions and careful review of
+manual mappings. The complete pipeline has not been rerun from scratch here.
 
 Cleaned and relational datasets are exported to `data/clean/` and
 `data/relational/`. External datasets and Wikipedia pages may change,
@@ -596,14 +749,101 @@ counts, identifiers or table structures.
 6. Data integration and validation
 7. Relational database design and implementation
 8. Visual style case study
-9. Exploratory data analysis and Python visualisation
-10. SQL business analysis
-11. Tableau dashboard development
-12. Business recommendations
+9. Initial EDA and manual data quality review
+10. Targeted financial enrichment and database synchronisation
+11. Supplementary streaming analysis
+12. Final EDA and Python visualisation
+13. Tableau dashboard development
+14. Business recommendations
 
 ## Findings and Recommendations
 
-To be completed following data analysis.
+### Main Findings
+
+- Recorded films increased from 148 in 2001 to 488 in 2025, peaking at
+  554 in 2023. This reflects the integrated dataset, not verified global totals.
+- Among 428 financially documented films, median budget is $39.50M, median
+  revenue $64.27M and median revenue-to-budget ratio 1.96x. Budget and revenue
+  have a Pearson correlation of 0.67. The restricted sensitivity sample of 404
+  films yields a median ratio of 2.01x and correlation of 0.66.
+
+| Production budget category | Films | Median ratio | Matched award recognition |
+| --- | ---: | ---: | ---: |
+| Micro (up to $5M) | 82 | 1.38x | 4.88% |
+| Low (over $5–20M) | 86 | 0.90x | 13.95% |
+| Mid (over $20–50M) | 75 | 1.63x | 18.67% |
+| High (over $50–100M) | 104 | 2.64x | 41.35% |
+| Blockbuster (over $100M) | 81 | 2.86x | 69.14% |
+
+- Among genres with at least ten complete financial records, excluding the
+  generic Animation label, Comedy (2.49x, n=249), Family (2.19x, n=310) and
+  Adventure (2.15x, n=238) provide relevant commercial benchmarks.
+- Selected studio portfolios show distinct success profiles: Illumination
+  (8.46x median ratio, 13 financial films), Pixar (3.78x, 24 financial films)
+  and Laika Entertainment (100% matched recognition across six associated
+  films). Disney and Pixar are included as benchmarks, not excluded by the title.
+- The award dataset contains 428 nominations and 88 wins for 207 unique films.
+  Recognised films have higher average IMDb ratings (7.21 vs 6.21) and higher
+  median commercial ratios (3.24x, n=129 vs 1.55x, n=299). Their budgets are
+  also substantially larger. In the high-budget category, recognised films
+  have a median ratio of 3.84x (n=43) versus 2.54x (n=61).
+
+### Animation Techniques and Visual Styles
+
+Among classified films, CGI's share rises from 30.61% in 2001–2005 to 44.85%
+in 2021–2025; 2D animation declines from 61.63% to 42.91%, and Mixed Animation
+rises from 1.22% to 5.05%. These are shares of classified records only.
+
+| Technique | Films | Financial films | Median ratio | Median IMDb | Recognition |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| CGI | 748 | 199 | 2.68x | 6.00 | 12.17% |
+| 2D Animation | 809 | 49 | 1.53x | 6.60 | 4.82% |
+| Stop-Motion | 49 | 16 | 1.54x | 6.80 | 42.86% |
+| Mixed Animation | 48 | 7 | 2.46x | 6.75 | 16.67% |
+| Animation / Live Action | 64 | 25 | 2.92x | 5.70 | 14.06% |
+
+The remaining nine classified films belong to Rotoscope or Other. In the
+40-film visual style sample, conventional 3D has a median budget of $170M
+and ratio of 5.20x (10 financial films); graphic/comic styles have a median
+budget of $85M and ratio of 3.65x (four financial films). Painterly/illustrative
+films have the highest median IMDb rating (8.0). Two painterly CGI examples
+provide useful case benchmarks, not evidence of a causal style advantage:
+
+| Film | Budget | Reported revenue | Ratio | IMDb | Nominations / wins |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Puss in Boots: The Last Wish | $90M | $482.13M | 5.36x | 7.9 | 3 / 0 |
+| The Wild Robot | $78M | $335.22M | 4.30x | 8.1 | 5 / 1 |
+
+### Streaming Findings
+
+Within the 22-film Netflix sample, KPop Demon Hunters records 863.7M viewing
+hours in 2025; Leo records 399.8M across five observed periods without matched
+nominations. The Mitchells vs. the Machines records 179.5M across six periods.
+Klaus records 69M hours, 83.9% in the second halves of 2023–2025, consistent
+with recurring seasonal engagement (the reports cannot isolate Christmas).
+Award-recognised films (n=14) have higher mean IMDb ratings (7.02 vs 6.28), but
+lower median average hours per observed period (16.87M vs 26.74M, n=8 without
+matched nominations). Unequal exposure limits direct comparisons.
+
+### Preliminary Strategic Recommendations
+
+Investigate a stylised CGI family adventure with comedic elements, using a
+historical high-budget range (over $50M up to $100M) as an initial planning
+benchmark rather than a fixed future budget. Painterly and graphic approaches
+offer creative references; stop-motion provides an artistic benchmark.
+Compare theatrical and streaming distribution options, including sustained
+catalogue engagement and seasonal storytelling, without equating viewing hours
+with revenue. Test audience demand, creative feasibility, production costs,
+marketing and distribution economics before committing funds. These are
+historically informed opportunities, not predictions for 2030–2031.
+
+### Tableau Development
+
+Three dashboard themes are planned: Industry & Commercial Performance,
+Creative & Artistic Performance, and Streaming & Audience Engagement.
+The four KPI sheets, annual activity line chart and two budget comparison
+charts are completed. Remaining charts, dashboard assembly and presentation
+are in progress. No public dashboard link is claimed yet.
 
 ## Project Status
 
@@ -623,10 +863,13 @@ In development.
 - [x] Entity-Relationship Diagram (ERD)
 - [x] MySQL database implementation and import
 - [x] Visual style case study classification
-- [ ] Exploratory data analysis
-- [ ] SQL business queries
-- [ ] Tableau dashboard
-- [ ] Business recommendations
+- [x] Manual data quality review
+- [x] Financial enrichment
+- [x] Streaming engagement case study
+- [x] Exploratory data analysis
+- [x] Tableau analytical dataset exports
+- [ ] Tableau dashboard (in progress)
+- [ ] Final business recommendations (preliminary findings documented)
 - [ ] Final presentation
 
 ### Development Log
@@ -673,3 +916,20 @@ In development.
 - Imported and validated 48,313 database records.
 - Classified 40 films by visual style and updated the database and CSV.
 - Updated documentation to reflect completed data preparation and limitations.
+
+#### 9 December 2026
+
+- Investigated suspicious records during initial EDA and documented exclusions.
+- Removed 34 films, corrected unreliable financial values and synchronised MySQL.
+- Preserved audit snapshots and enriched 15 films with 22 missing financial values.
+- Combined six Netflix reports and analysed 22 selected animated films.
+- Completed EDA, sensitivity analysis, studio, genre, awards, technique and style comparisons.
+- Exported seven Tableau datasets and documented preliminary strategic findings.
+- Streamlined SQL scope to database creation and validation after assessment clarification.
+- Prepared raw dataset access documentation and began Tableau KPI worksheets.
+
+#### 10 December 2026
+
+- Completed the industry activity and budget performance worksheets in Tableau.
+- Updated project documentation, final analytical coverage and limitations.
+- Dashboard assembly, final presentation and recommendations remain in progress.

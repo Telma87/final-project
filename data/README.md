@@ -40,13 +40,19 @@ IMDb data is subject to its original terms of use.
 
 ## 3. Academy Awards
 
-Contains historical Academy Award nominations and winners.
+Source: [The Oscar Award, 1927–2026 — Unanimad, Kaggle](https://www.kaggle.com/datasets/unanimad/the-oscar-award)
 
-Required filename:
+Download the dataset and extract both CSV files into the `data/raw/` directory.
+
+Required filenames:
 
 - `full_data.csv`
+- `the_oscar_award.csv`
 
-The relevant historical records are filtered and processed in the corresponding data preparation notebook.
+Both files are used during the initial comparison in Notebook 03. The more comprehensive `full_data.csv` is selected for subsequent data integration and analysis.
+
+Original source:
+[Academy Awards Database](https://awardsdatabase.oscars.org/)
 
 ## 4. Netflix — Streaming Engagement
 
