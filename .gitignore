@@ -20,3 +20,12 @@ data/raw/*
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Tableau temporary and backup files
+*.twbr
+*.twb~
+*.twbx~
+
+# Temporary Excel files
+~$*.xlsx
+~$*.xls

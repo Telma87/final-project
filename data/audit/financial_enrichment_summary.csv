@@ -1,0 +1,4 @@
+indicator,before,after,additional_values,coverage_pct
+Production budget,700,708,8,7.62
+Worldwide revenue,790,804,14,8.65
+Both budget and revenue,419,428,9,4.61

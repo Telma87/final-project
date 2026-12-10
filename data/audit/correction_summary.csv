@@ -1,0 +1,7 @@
+table,original_records,corrected_records,removed_records
+films,9326,9292,34
+studios,4036,4029,7
+genres,23,23,0
+film_studios,10828,10799,29
+film_genres,23672,23574,98
+nominations,428,428,0
