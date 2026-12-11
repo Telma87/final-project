@@ -12,13 +12,17 @@ To reproduce the data preparation and analysis, download the required datasets f
 
 Contains movie metadata, production budgets, worldwide revenues, production companies and other film attributes.
 
-The project uses version 11 of the TMDB movie dataset available through Kaggle.
+Source: [TMDB Movies Dataset — Asaniczka, Kaggle](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies).
+
+The project uses version 11 of this dataset.
 
 Required filename:
 
 - `TMDB_movie_dataset_v11.csv`
 
 The original dataset version should be used wherever possible to ensure consistency with the project results.
+
+Notebook 06 also uses `TMDB_movie_dataset_updated.csv` for a diagnostic comparison with a later download. This file did not contribute records to the final population; it is needed only to reproduce that diagnostic comparison.
 
 ## 2. IMDb — Film Metadata and Audience Ratings
 
@@ -69,7 +73,7 @@ Download the full Excel report from each publication and rename it as specified 
 | January–June 2025 | [Netflix Report](https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2025) | `netflix_engagement_2025_H1.xlsx` |
 | July–December 2025 | [Netflix Report](https://about.netflix.com/en/news/what-we-watched-the-second-half-of-2025) | `netflix_engagement_2025_H2.xlsx` |
 
-Streaming engagement is analysed separately from theatrical financial performance.
+Streaming engagement is analysed separately from theatrical financial performance in Notebook 08d. The final presentation includes the 22-film Netflix case study; streaming is not a fourth Tableau dashboard.
 
 ## 5. Supplementary Web Scraping
 
@@ -101,12 +105,58 @@ Individual source references, collection dates and financial corrections are doc
 | `audit/` | Data quality corrections, enrichment records and original data backups |
 | `tableau/` | Analysis-ready datasets prepared for Tableau |
 
-## 8. Reproducibility and Limitations
+## 8. Final Analytical Outputs
+
+The completed project (presented on 11 December 2026) contains six relational
+CSV tables, with 48,145 records in total, and seven analytical exports.
+
+| Relational file | Rows |
+|---|---:|
+| `films.csv` | 9,292 |
+| `studios.csv` | 4,029 |
+| `genres.csv` | 23 |
+| `film_studios.csv` | 10,799 |
+| `film_genres.csv` | 23,574 |
+| `nominations.csv` | 428 |
+
+| Analytical export (`tableau/`) | Rows | Grain |
+|---|---:|---|
+| `film_analysis.csv` | 9,292 | Film |
+| `studio_analysis.csv` | 10,799 | Studio–film |
+| `genre_analysis.csv` | 23,574 | Genre–film |
+| `studio_benchmarks.csv` | 14 | Studio |
+| `award_records.csv` | 428 | Nomination |
+| `streaming_engagement.csv` | 109 | Film–period |
+| `streaming_summary.csv` | 22 | Film |
+
+These are analytical outputs, not additional raw downloads. The streaming
+exports support the Python case study and presentation, even though they are
+stored alongside Tableau-ready datasets. The published workbook contains
+three dashboards: Market & Investment, Studios & Genres, and Creative & Artistic.
+
+[View the Tableau Public workbook](https://public.tableau.com/app/profile/telma.guerreiro/viz/Book1_17969122819400/VisualStyle).
+See the [main project README](../README.md) for the methodology, findings,
+limitations and final presentation details.
+
+## 9. Reproducibility and Limitations
 
 The project uses historical data snapshots collected during the development of the analysis.
 
 As some sources are updated regularly, downloading newer datasets may result in differences in film counts, audience ratings, financial information and data coverage.
 
-All datasets remain subject to their original providers' licensing and usage conditions.
+For a complete rebuild, follow the notebook order and MySQL setup in the
+main README. Notebooks 08b and 08c depend on the audit snapshots in
+`audit/pre_review/` and `audit/pre_enrichment/`, respectively. Verify manual
+film-ID mappings before applying corrections or visual style classifications
+to regenerated datasets. The full pipeline has not been independently rerun
+from scratch for this documentation update.
+
+Only 428 films (4.61%) have both budget and revenue; missing financial values
+are not zero. Technique and visual style coverage are also incomplete. The
+Netflix sample is purposive and observation periods differ.
+
+All datasets, derived files, audit backups, published dashboards and packaged
+workbooks remain subject to their original providers' licensing and usage
+conditions. Educational use does not automatically grant redistribution rights.
 
 This project was developed for educational and non-commercial analytical purposes.

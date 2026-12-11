@@ -4,6 +4,10 @@
 
 **Interactive dashboards:** [Explore Beyond Disney on Tableau Public](https://public.tableau.com/app/profile/telma.guerreiro/viz/Book1_17969122819400/VisualStyle)
 
+**Project status:** Completed and presented on 11 December 2026 (Ironhack Data Analytics, Track B — Business Analytics).
+
+**Final presentation:** `Beyond-Disney-final-project.ppsx` (PowerPoint Show; 13 slides).
+
 ## Business Context
 
 The animation industry has undergone significant technological,
@@ -130,8 +134,8 @@ to support long-term investment decisions, budget allocation,
 creative direction and competitive positioning for the
 development of a new animated feature film.
 
-The analysis will identify historical patterns and strategic
-opportunities rather than attempt to guarantee or precisely
+The completed analysis identifies historical patterns and strategic
+opportunities rather than attempting to guarantee or precisely
 predict future movie performance.
 
 ## Project Scope
@@ -500,7 +504,9 @@ Film-level and period-level outputs remain supplementary CSVs, outside MySQL.
 Notebook 09 uses the corrected and enriched relational CSVs, aggregating awards
 before joining to preserve one row per film. Studio and genre associations are
 analysed separately. The EDA uses descriptive statistics, distributions,
-correlations, group comparisons and a sensitivity analysis, not predictive modelling.
+correlations, group comparisons and a sensitivity analysis. The study is
+exploratory and descriptive; it does not use formal inferential hypothesis
+testing or predictive modelling.
 
 | Indicator | Available films | Coverage |
 | --- | ---: | ---: |
@@ -857,9 +863,56 @@ The supplementary Netflix streaming analysis remains in Notebook 08d and the pre
 
 The public link is supplied by the project author. Third-party data usage and redistribution conditions remain applicable to published workbooks.
 
+## Final Presentation
+
+The final presentation was delivered on 11 December 2026, with a ten-minute
+presentation and a separate one-minute Tableau demonstration allocated.
+The 13-slide PowerPoint Show follows a cinematic narrative, opening with
+Disney's historical position in animation and returning to the investment
+question in the conclusion.
+
+The presentation opens with an award-history comparison: as reported in the
+slides, Disney or Pixar won 12 of 17 Best Animated Feature Oscars for film
+years 2001–2017 and 3 of 8 for 2018–2025. The opening highlights
+that none of the last four awards in that comparison went to Disney or Pixar,
+referencing Pinocchio, The Boy and the Heron, Flow and KPop Demon Hunters.
+The slides also report a decline
+in their combined share of wins across the Oscars, Annies and BAFTAs from
+62% to 19%. These are presentation-level descriptive comparisons of selected
+awards, not measures of market share or comprehensive studio performance.
+
+The presentation addresses five stakeholder questions:
+
+| Question | Evidence-based direction |
+| --- | --- |
+| How much should we invest? | Investigate the historical high-budget category (over $50M to $100M), not a fixed future budget. |
+| What kind of story? | Family adventure with comedic elements. |
+| Which animation technique? | CGI as the primary production approach to investigate; stop-motion as an artistic benchmark. |
+| Which visual style? | Distinctive stylised aesthetics, with painterly CGI case examples. |
+| How should we distribute it? | Evaluate theatrical and streaming options, including catalogue longevity. |
+
+The presentation explains the use of medians to reduce the influence of
+extreme hits. It contrasts the high-budget category (median budget $79M;
+median revenue-to-budget ratio 2.64x) with blockbusters (median budget $150M;
+ratio 2.86x), as reported in the presentation. This is a comparison of
+production spending and gross revenue multiples, not equivalent profit or
+a quantified measure of investment risk. Each question uses its own
+available-data sample.
+
+The presentation uses analytical visualisations, film examples, the relational
+database methodology and a supplementary Netflix case study. Tableau supports
+interactive exploration separately. The recommended next step is to prototype
+the visual direction, test it with audiences and assess production costs for
+the planned release window. No forecast or causal claim is made.
+
+Presentation file: `Beyond-Disney-final-project.ppsx` (intended location: `slides/`).
+Film imagery and other third-party presentation media remain subject to their
+respective rights and usage conditions.
+
 ## Project Status
 
-Analysis and Tableau dashboards completed; presentation prepared for final rehearsal.
+Completed and presented on 11 December 2026. All analytical and presentation
+stages are complete.
 
 - [x] Business problem definition
 - [x] Data acquisition
@@ -882,7 +935,7 @@ Analysis and Tableau dashboards completed; presentation prepared for final rehea
 - [x] Tableau analytical dataset exports
 - [x] Tableau dashboards and Tableau Public publication
 - [x] Evidence-based business recommendations
-- [ ] Final presentation rehearsal and delivery
+- [x] Final presentation and delivery
 
 ### Development Log
 
@@ -946,4 +999,11 @@ Analysis and Tableau dashboards completed; presentation prepared for final rehea
 - Updated project documentation, final analytical coverage and limitations.
 - Completed the Market & Investment, Studios & Genres and Creative & Artistic dashboards and published the workbook on Tableau Public.
 - Retained streaming analysis in Python and the presentation rather than creating a fourth dashboard.
-- Prepared the presentation and documented strategic recommendations; final rehearsal and delivery remain pending.
+- Prepared the presentation and documented strategic recommendations.
+
+#### 11 December 2026
+
+- Finalised the 13-slide cinematic presentation around five stakeholder questions.
+- Included the historical Disney/Pixar award comparison, Python analytical findings, film case studies and supplementary streaming analysis.
+- Delivered the final project presentation.
+- Completed the project documentation, preserving analytical limitations and reproducibility instructions.
