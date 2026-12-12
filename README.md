@@ -6,7 +6,7 @@
 
 **Project status:** Completed and presented on 11 December 2026 (Ironhack Data Analytics, Track B — Business Analytics).
 
-**Final presentation:** `Beyond-Disney-final-project.ppsx` (PowerPoint Show; 13 slides).
+**Final presentation:** [PowerPoint](slides/Beyond-Disney-final-project.pptx) · [PDF](slides/Beyond-Disney-final-project.pdf) · [Slideshow](slides/Beyond-Disney-presentation-mode.ppsx).
 
 ## Business Context
 
@@ -649,18 +649,32 @@ commercial outcomes.
     │   ├── clean/
     │   ├── relational/
     │   ├── audit/
+    │   │   ├── pre_review/
+    │   │   └── pre_enrichment/
     │   ├── tableau/
     │   └── README.md
     ├── notebooks/
+    │   └── 10_presentation_visualisations.ipynb
     ├── figures/
+    │   └── presentation/
     ├── slides/
+    │   ├── ppt_images/
+    │   ├── Beyond-Disney-final-project.pdf
+    │   ├── Beyond-Disney-final-project.pptx
+    │   └── Beyond-Disney-presentation-mode.ppsx
     ├── sql_scripts/
-    ├── tableau/             # Tableau workbook
+    │   ├── create.sql
+    │   └── validate.sql
+    ├── tableau/
+    │   └── Beyond Disney.twb
     ├── environment.yml
     ├── .gitignore
     └── README.md
 
 ### Notebooks
+
+The project contains 14 notebooks: 13 original analytical notebooks and one
+post-presentation visualisation notebook.
 
 | Notebook | Purpose |
 | --- | --- |
@@ -677,6 +691,7 @@ commercial outcomes.
 | `08c_financial_data_enrichment.ipynb` | Targeted financial research and synchronisation |
 | `08d_streaming_engagement.ipynb` | Supplementary Netflix case study |
 | `09_exploratory_data_analysis.ipynb` | Completed EDA and Tableau exports |
+| `10_presentation_visualisations.ipynb` | Presentation-optimised visualisations with improved typography and readability |
 
 Raw datasets are stored separately from cleaned datasets
 to preserve the original source information.
@@ -737,6 +752,10 @@ the notebooks in JupyterLab.
     their grains distinct. For EDA alone, start with the final relational CSVs
     and the two streaming outputs (where access is permitted); no MySQL connection
     is needed for Notebook 09.
+
+13. Optionally, use Notebook 10 to regenerate the presentation-specific figures
+    in `figures/presentation/` after the analytical outputs are available.
+    This is a presentation refinement, not a required data preparation step.
 
 The saved notebook outputs document the original analysis snapshot. Full
 reproduction requires source access, matching versions and careful review of
@@ -849,6 +868,9 @@ historically informed opportunities, not predictions for 2030–2031.
 
 [Explore the published workbook on Tableau Public](https://public.tableau.com/app/profile/telma.guerreiro/viz/Book1_17969122819400/VisualStyle).
 
+The local workbook is stored at [`tableau/Beyond Disney.twb`](tableau/Beyond%20Disney.twb).
+The published Tableau Public URL remains unchanged.
+
 The workbook contains three complementary dashboards:
 
 | Dashboard | Analytical purpose |
@@ -905,7 +927,14 @@ interactive exploration separately. The recommended next step is to prototype
 the visual direction, test it with audiences and assess production costs for
 the planned release window. No forecast or causal claim is made.
 
-Presentation file: `Beyond-Disney-final-project.ppsx` (intended location: `slides/`).
+Presentation deliverables in `slides/`: [PowerPoint](slides/Beyond-Disney-final-project.pptx),
+[PDF](slides/Beyond-Disney-final-project.pdf) and
+[PowerPoint slideshow](slides/Beyond-Disney-presentation-mode.ppsx).
+
+Following presentation feedback, selected Python graphs were regenerated with
+larger fonts and improved label positioning using Notebook 10. The updated
+figures are stored separately in `figures/presentation/`, preserving the original
+EDA figures and analytical results.
 Film imagery and other third-party presentation media remain subject to their
 respective rights and usage conditions.
 
@@ -978,7 +1007,9 @@ stages are complete.
 - Integrated audience ratings, award nominations and animation techniques.
 - Prepared and validated six relational tables.
 - Designed the ERM and ERD and implemented the MySQL schema.
-- Imported and validated 48,313 database records.
+- Imported and validated 48,313 database records before the manual data
+  quality review. Following the subsequent review and corrections, the final
+  database contains 48,145 records across six relational tables.
 - Classified 40 films by visual style and updated the database and CSV.
 - Updated documentation to reflect completed data preparation and limitations.
 
@@ -1007,3 +1038,15 @@ stages are complete.
 - Included the historical Disney/Pixar award comparison, Python analytical findings, film case studies and supplementary streaming analysis.
 - Delivered the final project presentation.
 - Completed the project documentation, preserving analytical limitations and reproducibility instructions.
+
+#### 11–12 December 2026 — Post-presentation refinements
+
+- Incorporated feedback received following the final project presentation.
+- Created presentation-specific visualisations with larger fonts,
+  improved label positioning and enhanced readability.
+- Preserved the original exploratory analysis and analytical outputs.
+- Updated the presentation and exported a PDF version.
+- Added Notebook 10 to document the presentation visualisation workflow.
+- Renamed the local Tableau workbook to `Beyond Disney.twb`.
+- Removed unnecessary temporary files and the unused empty Notebook 05c.
+- Finalised repository organisation and documentation.
